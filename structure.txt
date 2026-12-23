@@ -1,0 +1,35 @@
+1. Features
+Add, update, view, and delete student records.
+Add and manage recruiting companies.
+Create job opportunities.
+Register students for placement opportunities.
+Prevent duplicate applications.
+Track eligibility based on minimum CGPA.
+Manage application status.
+Record interview rounds and feedback.
+Track selected and rejected students.
+Generate company-wise placement reports.
+Export placement records to CSV.
+
+2. Project folder structure
+Digital_College_Placement_Management/
+│
+├── main.py
+├── storage.py
+├── validators.py
+├── student_manager.py
+├── company_manager.py
+├── placement_manager.py
+├── report_manager.py
+│
+├── data/
+│   ├── students.json
+│   ├── companies.json
+│   ├── jobs.json
+│   └── applications.json
+│
+├── reports/
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
